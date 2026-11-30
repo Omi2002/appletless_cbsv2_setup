@@ -1,0 +1,8 @@
+build/
+dist/
+*.spec
+output/
+*.log
+resources/*.exe
+__pycache__/
+*.pyc
